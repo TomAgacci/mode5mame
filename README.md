@@ -1,5 +1,8 @@
 Mode 5 Compressed Zero-Circle Pulse Interpreter™
 
+A lightweight, real-time processing engine that uses zero-circle mathematics, 16-bit pulse compression, and predictive motion tracking to coordinate movement, lighting, and visual effects with efficient bitwise operations.
+
+-----------------------------------------------------------------------------------------------
 # mode5mame
 A mame port of mode5 engine which runs dynamic polygons at 60fps. Map loads infinitely.
 CREATIVE COMMONS LICENSE
