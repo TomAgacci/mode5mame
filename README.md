@@ -1,3 +1,5 @@
+Mode 5 Compressed Zero-Circle Pulse Interpreter™
+
 # mode5mame
 A mame port of mode5 engine which runs dynamic polygons at 60fps. Map loads infinitely.
 CREATIVE COMMONS LICENSE
